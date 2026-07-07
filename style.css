@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body,
+p   {
+    padding: 0;
+    margin: 0;
+    font-size: 20px;      
+    font-style: normal;    
+    color: rgb(80, 78, 78); 
+    text-align: center;     
+}
+
+
+.principal {
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 75% 25%;
+    grid-template-rows: 140px 380px 600px;
+    grid-template-areas: "cabecalho cabecalho" 
+                         "secao secao" 
+                         "rodape rodape";
+}
+
+header {
+   grid-area: cabecalho;
+   background-color: #E2FFD9;
+}
+
+section {
+    grid-area: secao;
+    background-color: #275f94;
+    text-align: center;
+ }
+
+ footer {
+    grid-area: rodape;
+    background-color: #fffc456b;
+    
+    
+    
+ }
+
+ .navbar{
+    display: flex;
+    text-align: center;
+    list-style: none;
+    gap: px;
+    justify-content: center;
+    padding: 48px 59px;
+   
+ }
+ ul img {
+  position: absolute;
+  left: 0;
+  width: 180px;
+  top: -35px;
+   
+  }
+  .navbar {
+    display: flex;
+    list-style: none;
+    gap: 40px
+  }
+
+
+
+
+  .cadastroelogin {
+   font-size: 70px;
+   color: #a9f3bf;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   padding-top: 8%;
+  }
+
+
+  .quadradologin {
+   position: absolute;
+   top: 76%;
+   left: 50%;
+   transform: translate(-50%, -50%); /* Puxa o elemento exatamente para o meio */
+   background-color: #275f94;
+   height: 400px;
+   width: 489px;
+   border-radius: 12%;
+
+  }
+
+
+  .email {
+   font-size: 38px;
+   padding-right: 3%;
+   padding-top: 22%;
+   color: #a9f3bf;;
+ 
+  }
+
+  .senha {
+   font-size: 38px;
+   padding-right: 3%;
+   padding-top: 20%;
+   color: #a9f3bf;;
+
+  }
+
+  input {
+   font-size: 30px;
+   width: 310px;
+  }
+
+  .cachorroecat img { 
+   height: 398px;
+   width: 355px;
+   padding-top: 3%;
+   position: absolute;
+   left: 80%;
+
+   
+  }
+  .brinquedoint {
+   height: 390px;
+   width: 350px;
+   padding-top: 3%;
+   position: absolute;
+   right: 80%;
+
+  }
+
+  .petisco {
+   height: 390px;
+   width: 350px;
+   padding-top: 3%;
+   position: absolute;
+   right: 63%;
+
+
+  }
+
+  .camacat {
+   height: 390px;
+   width: 350px;
+   padding-top: 3%;
+   position: absolute;
+   left: 63%;
+
+
+  }
